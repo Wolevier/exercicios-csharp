@@ -13,7 +13,7 @@ namespace Exericio04_CalcularSalario
             int numeroCracha = int.Parse(Console.ReadLine());
             Console.Write("Insira o número de horas trabalhadas: ");
             double horasTrabalhadas = double.Parse(Console.ReadLine());
-            Console.Write("Insira o valor da hora do funcionário: ");
+            Console.Write("Insira o valor da hora do funcionário (Caso Decimal, usar vírgula): ");
             double valorHora = double.Parse(Console.ReadLine());
             double salario = horasTrabalhadas * valorHora;
             Console.WriteLine($"\n\nNome: {nomeCompleto}\nCrachá: {numeroCracha}\nSalário:R${salario.ToString("F2")}");

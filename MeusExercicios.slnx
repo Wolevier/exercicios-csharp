@@ -3,4 +3,5 @@
   <Project Path="Exercicio02_SomaInteiros/Exercicio02_SomaInteiros.csproj" Id="c186b8e4-7c4c-4834-89bf-37caafe7a8d8" />
   <Project Path="Exercicio03_CalcularAreaCirculo/Exercicio03_CalcularAreaCirculo.csproj" Id="5633537e-fdab-48e8-bb38-4e04d886be19" />
   <Project Path="Exercicio04_CalcularSalario/Exercicio04_CalcularSalario.csproj" Id="fe98fb5c-0e3f-4e6b-aef3-1ab33dc32aa9" />
+  <Project Path="Exercicio05_VendaProduto/Exercicio05_VendaProduto.csproj" Id="e75e6008-d7fd-439f-945f-2bbe62fd30b4" />
 </Solution>
