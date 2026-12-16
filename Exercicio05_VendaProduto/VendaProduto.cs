@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Globalization;
-using System.Threading.Channels;
 
 namespace Exercicio05_VendaProduto
 {
@@ -10,11 +9,11 @@ namespace Exercicio05_VendaProduto
         {
             Console.WriteLine("--------|VENDAS|-------");
             Console.WriteLine("COD | QUANT | VALOR UNIT. ");
-            string[] Produto1 = Console.ReadLine().Split(" ");
+            string[] produto1 = Console.ReadLine().Split(' ');
             Console.WriteLine("COD | QUANT | VALOR UNIT. ");
-            string[] Produto2 = Console.ReadLine().Split(" ");
-            double valorTotalProdutos = (double.Parse(Produto1[1]) * double.Parse(Produto1[2],CultureInfo.InvariantCulture)) + (double.Parse(Produto2[1]) * double.Parse(Produto2[2],CultureInfo.InvariantCulture));
-            Console.WriteLine($"Valor total a pagar: R$ {valorTotalProdutos.ToString("F2")}");
+            string[] produto2 = Console.ReadLine().Split(' ');
+            double valorTotalProdutos = (int.Parse(produto1[1]) * double.Parse(produto1[2],CultureInfo.InvariantCulture)) + (int.Parse(produto2[1]) * double.Parse(produto2[2],CultureInfo.InvariantCulture));
+            Console.WriteLine($"Valor total a pagar: R$ {valorTotalProdutos.ToString("F2",CultureInfo.InvariantCulture)}");
         }
     }
 }
