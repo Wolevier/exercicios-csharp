@@ -10,13 +10,13 @@ namespace Exercicio06_SaudacaoHorario
             Console.WriteLine("====== | APLICATIVO DE SAUDAÇÃO | ======");
             Console.Write("Qual seu nome? ");
             string nome = Console.ReadLine();
-            Console.Write("Insira a hora atual: ");
+            Console.Write("Insira a hora atual (ex: 14:30): ");
             int[] horaAtual = Array.ConvertAll(Console.ReadLine().Split(':'), int.Parse);
             if (horaAtual[0] < 12)
             {
                 saudacao = "Bom dia";
             }
-            else if (horaAtual[0] >= 12 && horaAtual[0] < 18)
+            else if (horaAtual[0] < 18)
             {
                 saudacao = "Boa tarde";
             }
