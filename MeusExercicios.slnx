@@ -7,4 +7,5 @@
   <Project Path="Exercicio06_SaudacaoHorario/Exercicio06_SaudacaoHorario.csproj" Id="1d7da746-2a0c-4494-a75e-0cb57abf77ba" />
   <Project Path="Exercicio07_ParImpar/Exercicio07_ParImpar.csproj" Id="d0551d8a-7dbc-4c72-bec2-e33142cdf6ac" />
   <Project Path="Exercicio08_PedidoLanchonete/Exercicio08_PedidoLanchonete.csproj" Id="86109e29-fe58-4cc7-bf74-19b75dcc199a" />
+  <Project Path="Exercicio09_ImpostoDeRenda/Exercicio09_ImpostoDeRenda.csproj" Id="5d0dd3a4-0fff-40c3-a60c-b9a504d5a4e9" />
 </Solution>
